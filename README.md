@@ -2,6 +2,12 @@
 
 # Cobble
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="Cobble — A city made of small things — save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered." width="100%">
+</p>
+<!-- visual:end -->
+
 **A city made of small things.**
 
 Your life, taking shape. A private city built from the small things you notice. Save a moment: the warm loaf in the window, a sentence someone said on a train, the light on wet pavement. A building appears. Colour is what kind of moment it was. Height is how much it mattered. Come back in a year and see what you made.
