@@ -4,7 +4,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="Cobble — A city made of small things — save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered." width="100%">
+  <img src="assets/readme/card.svg" alt="Cobble: A city made of small things - save a moment you noticed and a building appears; colour is the kind of moment, height is how much it mattered." width="100%">
 </p>
 <!-- visual:end -->
 
