@@ -1,0 +1,271 @@
+{
+  "$comment": "Every binary asset needs an entry. See drsamonline/gate-kit's assets gate.",
+  "assets": [
+    {
+      "path": "assets/readme/card.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "assets/upi-qr.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/assets/support-portrait.jpg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "docs/assets/upi-qr.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "favicon.svg",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "fonts/DMSans.woff2",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "fonts/IBMPlexMono-400.woff2",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "fonts/IBMPlexMono-500.woff2",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "fonts/Manrope.woff2",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "packaging/desktop/src-tauri/icons/icon.png",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/achievements.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city-3d-night.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city-3d.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city-landscape.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city-large.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city-map.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city-night.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/city.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/dark-timeline.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/dark.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/day-drawer.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/insights.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/landing-mobile.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/landing-night.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/landing.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/mobile-city.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/mobile.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/on-this-day.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/search.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/share.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/support.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/timeline.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/year-heatmap.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    },
+    {
+      "path": "screenshots/year-review.webp",
+      "source": "own",
+      "licence": "own",
+      "author": "Dr Sohil Momin",
+      "note": "an icon, screenshot or card this project ships"
+    }
+  ]
+}
