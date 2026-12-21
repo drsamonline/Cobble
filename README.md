@@ -180,6 +180,12 @@ Every capture is a real render of this repository at 1440×900, 1440×1000 and 3
 node --test tests/
 ```
 
+`node test-node.js` runs the suite and prints the total, which is the number this section states:
+
+```
+37 passed, 0 failed
+```
+
 Twenty-four tests over the two places where a bug costs data rather than pixels: the share format and the import validator. No framework, no dependencies — Node 20 ships the same Web Crypto the browser exposes, so the round-trip exercises the real format. The suite covers a city surviving encryption, two exports of the same city producing different salt and IV, a wrong PIN and a flipped ciphertext byte both failing, malformed bundles refused before any crypto runs, weights clamped rather than trusted, and eleven kinds of bad moment each rejected for its own reason.
 
 ## Quick start
