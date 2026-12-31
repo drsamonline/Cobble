@@ -12,13 +12,17 @@
  * cache is deleted on activate, and the new files are fetched with cache:reload
  * during install so a stale copy cannot win.
  */
-const CACHE_VERSION = 'v56';
+const CACHE_VERSION = 'v57';
 const CACHE_NAME = `cobble-${CACHE_VERSION}`;
 const ASSET_VERSION = '1.58.0';
 
 const PRECACHE = [
   './',
   './index.html',
+  // the eight screenshots index.html shows; the page grew them after this list was written
+  './screenshots/city.webp', './screenshots/city-night.webp', './screenshots/city-3d.webp',
+  './screenshots/city-map.webp', './screenshots/timeline.webp', './screenshots/insights.webp',
+  './screenshots/mobile.webp', './screenshots/share.webp',
   './hi.html',
   './gu.html',
   './app/',
